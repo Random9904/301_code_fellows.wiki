@@ -24,11 +24,11 @@ UDP is faster and simply sends data, does not care if you got it or not.
 Both have their use cases
 
 ### List and describe the ports used for the following:
-Telnet: 23
-SSH: 22
-DNS: udp 53
-SMTP: 25, 465, 587, 2525; depends on usage
-HTTP: 80
-HTTPS: 443
-RDP: 3389
-Ping: Part of ICMP therefore portless; it is an action part of a network protocol meaning layer 3 and not layer 4. You can try to ping a port 
+- Telnet: 23
+- SSH: 22
+- DNS: udp 53
+- SMTP: 25, 465, 587, 2525; depends on usage
+- HTTP: 80
+- HTTPS: 443
+- RDP: 3389
+- Ping: Part of ICMP therefore portless; it is an action part of a network protocol meaning layer 3 and not layer 4. You can try to ping a port 
